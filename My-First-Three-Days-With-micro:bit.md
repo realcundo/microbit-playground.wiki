@@ -1,4 +1,4 @@
-I was really excited when I got an email from @peconia asking me whether I wouldn't mind having micro:bit for a week. Of course I wanted it! Now! Ideally cancelling all real-world activities.
+I was really excited when I got an email from [@peconia](https://github.com/peconia) asking me whether I wouldn't mind having micro:bit for a week. Of course I wanted it! Now! Ideally cancelling all real-world activities.
 
 Micro:bit Marja arrived on Wednesday and I couldn't wait to get back home. I quickly checked what other people have done with micro:bits and I was really impressed. The sudden feeling of responsibility of having this rare microbit:bit made me panic a bit. What was I going to do with Marja? So little time, even fewer ideas!
 
