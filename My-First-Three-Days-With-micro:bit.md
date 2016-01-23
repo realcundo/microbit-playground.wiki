@@ -4,12 +4,12 @@ Micro:bit Marja arrived on Wednesday and I couldn't wait to get back home. I qui
 
 Once I calmed down, got home and connected Marja to the laptop, it was actually difficult not to come up with little scripts. :) So here they are, in chronological order.
 
-### read-sensors.py
+### read-sensors.py ([code](http://github.com/realcundo/microbit-playground/blob/master/read-sensors.py))
 I thought a good introductory script would be printing out status of all sensors. It didn't take long and I had a basic version showing current, minimum and maximum values of the accelerator. Adding buttons, compass and first 3 pins was easy as well.
 
 The only surprise was when I found out there are so many more pins than I expected. (And two are missing.) Some are input/output others are not. The script tries to figure out which ones are for what.
 
-### dice.py
+### dice.py ([code](http://github.com/realcundo/microbit-playground/blob/master/dice.py))
 I saw micro:bit for the first time in November 2015 at the Cambridge Python User Group meetup. I didn't quite manage to implement anything interesting but ideas started flowing when walking back home. One of the ideas was a dice/die simulator - all you had to do was to shake the board and the result would show up on the screen. Knowing how to read the accelerometer sensor I started exploring how to toggle some LEDs.
 
 There are two ways of constructing `Image`s that can be displayed on the screen: either creating them from Python strings or setting individual pixels using `set_pixel()`. Since I only wanted to display 6 different faces, I chose the former.
@@ -22,7 +22,7 @@ When thinking how I could improve it even further I realised that it'd be intere
 
 [[[images/video-dice-480.jpg]]](https://www.youtube.com/watch?v=iCOyiOLSi0c)
 
-### fire.py
+### fire.py ([code](http://github.com/realcundo/microbit-playground/blob/master/fire.py))
 When I started programming more seriously in the 90's I was fascinated by the demoscene. I was in awe seeing all the different demo effects people could do with humble hardware. One of those effects was fire. It turned out the algorithm was very simple (generate random row, blur the entire display, shift it up, repeat) so I simply had to implement some variations myself.
 
 Fast forward to 2016 and here I am, implementing fire on micro:bit. The somewhat limited 5x5 LED display makes it more difficult to see the actual fire but with a little bit of imagination it's there.
@@ -33,7 +33,7 @@ This was the first time I had to think harder how to implement this effect becau
 
 [[[images/video-fire-480.jpg]]](http://www.youtube.com/watch?v=T63j9puiMkY)
 
-### Light Painting
+### Light Painting ([code](http://github.com/realcundo/microbit-playground/blob/master/light-painting.py))
 When I was thinking about the 5x5 display I tried to figure out how to show larger images. That's when I realised that scrolling + moving the board results in light painting. Writing a script was the easy bit, making it show something recognisable turned out to be more difficult. Trying to move the board at the same speed as scrolling proved to be tricky.
 
 After many tries (waving my hand in front of the camera is rather tiresome!) I got a reasonable result: [[images/light-painting-hello-microbit-480.jpg]]
