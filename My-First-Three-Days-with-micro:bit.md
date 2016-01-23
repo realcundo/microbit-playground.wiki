@@ -20,7 +20,7 @@ The first version was up and running in no-time but it looked a bit dull. The re
 
 When thinking how I could improve it even further I realised that it'd be interesting to add a "cheat mode". As always, simpler done than said, cheat mode was implemented. All you have to do is to press any button whilst shaking and the result will always be 6.
 
-[[images/video-dice-480.jpg]]
+[[[images/video-dice-480.jpg]]](https://www.youtube.com/watch?v=iCOyiOLSi0c)
 
 ### fire.py
 When I started programming more seriously in the 90's I was fascinated by the demoscene. I fascinated by all the different demo effects people could do with humble hardware. One of those effects was fire. It turned out the algorithm was very simple (generate random row, blur the entire display, shift it up, repeat) so I had to implement different variations myself.
@@ -31,7 +31,7 @@ Again, simply showing some flames was not enough, so I added controls to increas
 
 This was the first time I had to think harder how to implement this effect because I have never written any "high-performance" image processing in Python. Was it faster to keep pixels as a string, manipulating it directly or was it faster to use `bytearray` and then display it using `set_pixel()`? I tried both and the latter was somewhat faster. I'm sure there's a better way of doing this. It was very tempting to use some assembler (like `asmleds.py`) but I didn't want to spend days learning how to pass `bytearray`s into assembler routine.
 
-[[images/video-fire-480.jpg]]
+[[[images/video-fire-480.jpg]]](http://www.youtube.com/watch?v=T63j9puiMkY)
 
 ### Light Painting
 When I was thinking about the 5x5 display I tried to figure out how to show larger images. That's when I realised that scrolling + moving the boards results in light painting. Writing a script was the easy bit, making it show something turned out to be more difficult. Trying to move the board at the same speed as scrolling proved to be tricky.
