@@ -42,3 +42,5 @@ I'll leave it to other clever people to come up with a mechanised light painting
 
 ***
 So that's my first couple of days with Marja. I'm really impressed how easy it is to write scripts for micro:bit. Idea-to-result trip is so straightforward.
+
+Read more in my [[second post|My-Last-Three-Days-With-micro:bit]].
