@@ -1,0 +1,10 @@
+My first three days went quickly, so did my second half of the week with micro:bit. (Yes, there are 7 days a week, but unfortunately Real Life got in the way.)
+
+My plans were grand. I wanted to use crocodile clips I received with Marja, so I connected them to a speaker. I wanted to make some noise. Being influenced by all the ZX Spectrum beeper music, I thought I could make a simple sequencer. After all, playing chords is not that difficult, you just have to repeat all tones in rapid succession (for example [Antiriad](https://www.youtube.com/watch?v=0gtbIY8sAE4)). Drums and other effects could be achieved by dynamically adjusting the pitch or even sending my own data to the pins. It turned out I was a little overambitious and all I did was:
+
+### drumkit.py ([code](http://github.com/realcundo/microbit-playground/blob/master/drumkit.py))
+My problem was time. I didn't realise how much time and effort it takes to make noise that resembles anything. I'm sure I'd have succeeded eventually (if it's possible on a Spectrum, it must be possible on a micro:bit), but I didn't want to dedicate that much time to a single project. If I ever get hold of my very own micro:bit, I'll definitely explore this more. Maybe with the help of some C code or assembler one could achieve samples (like [Dark Fusion](https://www.youtube.com/watch?v=gXe51IsT2xs) - yes, it does sound like nails in a hoover, but it's cool nails in a cool hoover).
+
+`drumkit.py` is a very simple drum sequencer. It can generate some noises at predefined intervals. I was deciding whether to implement some kind of user interface, but I decided against it - generated noises are not so exciting that people would want to spend much time with it.
+
+I also played with some chords (you can see a simple frequency table) but in the end I didn't really use them. I'm not a musician and producing anything listenable would probably take ages. 
